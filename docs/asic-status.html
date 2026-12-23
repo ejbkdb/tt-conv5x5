@@ -106,7 +106,7 @@ svg .arrowhead { fill: var(--ink-2); } svg .arrowhead-m { fill: var(--metal); }
 <header>
   <div class="eyebrow">Tiny Tapeout · Sky130 · 3×2 tile · 25 MHz</div>
   <h1>A 5×5, 64-filter int8 convolution engine with hardwired weights</h1>
-  <p>The top module is <span class="mono">tt_um_ejbkdb_conv7x7</span> on branch <span class="mono">ring-datapath</span> (commit <span class="mono">65fe63e</span>). The host streams a grayscale image in, 5 pixels per column. For each output pixel the chip returns 64 exact signed 20-bit sums. The 1,600 weights are synthesized into logic gates, so they are fixed at tapeout.</p>
+  <p>The top module is <span class="mono">tt_um_ejbkdb_conv7x7</span> on branch <span class="mono">ring-datapath</span> (commit <span class="mono">00cfd44</span>). The host streams a grayscale image in, 5 pixels per column. For each output pixel the chip returns 64 exact signed 20-bit sums. The 1,600 weights are synthesized into logic gates, so they are fixed at tapeout.</p>
   <div class="checks" aria-label="Validation status">
     <div class="chk"><span class="pill ok">Pass</span><b>RTL simulation</b><span>10/10 cocotb tests against a NumPy reference. Deliberately broken RTL fails them.</span></div>
     <div class="chk"><span class="pill ok">Pass</span><b>Place &amp; route, run G</b><span>Routed with 0 DRC and 0 LVS errors. Setup and hold met at all corners.</span></div>
